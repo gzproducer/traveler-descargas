@@ -2,7 +2,7 @@
 
 Concéntrate mientras tu viajero sube la montaña. Para Windows 10 y 11 (64 bits).
 
-## [⬇ Descargar Traveler](https://github.com/gzproducer/traveler-descargas/releases/latest/download/Traveler-Instalar.exe)
+## [⬇ Descargar Traveler](https://buy.polar.sh/polar_cl_EBAOuH2ysOpqZ41y6VJcUXw4aF6VUa1QjcbCT3EQGMI)
 
 ## Cómo instalar
 
